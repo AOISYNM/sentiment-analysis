@@ -163,6 +163,4 @@ To deploy your own copy:
 **AOISYNM**
 GitHub: [@AOISYNM](https://github.com/AOISYNM)
 
-## License
 
-This project is licensed under the MIT License. See the `LICENSE` file for details.
