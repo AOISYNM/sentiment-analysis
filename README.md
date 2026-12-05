@@ -18,7 +18,6 @@ A web application that analyzes text and classifies its sentiment as **positive*
 - [Usage](#usage)
 - [Deployment](#deployment)
 - [Limitations](#limitations)
-- [Future Improvements](#future-improvements)
 - [Author](#author)
 - [License](#license)
 
