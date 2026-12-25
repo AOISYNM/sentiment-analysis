@@ -4,9 +4,6 @@ A web application that analyzes text and classifies its sentiment as **positive*
 
 **Live demo:** [https://sentiment-analysis-pe9b.onrender.com/](https://sentiment-analysis-pe9b.onrender.com/)
 
-> The demo is hosted on Render's free tier. If the app has been idle, the first load can take up to a minute while the server wakes up.
-
----
 
 ## Table of Contents
 
